@@ -60,7 +60,7 @@ Use the Consolidate*.CASTArchitect models and Service_Entries_Inventory_alltechn
 2. Service_Entries_Inventory_alltechno <br />
  Select the link between front-end and call to Webservices - http/https End point to other Application are listed here
  Select the link between Receive Webservices to Back-end - Entry point from other Application are listed here
-<img width="592" alt="Screenshot (37)" src="https://user-images.githubusercontent.com/93122168/169007405-c36839f7-1e06-4b03-adeb-14d27f9f9cda.png">
+<img width="592" alt="Screenshot (37)" src="https://user-images.githubusercontent.com/93122168/169017487-d60f175e-fef8-40df-ae00-3b6408236696.png">
  
 3. Detail Documentation<br />
 Present inside Description folder
