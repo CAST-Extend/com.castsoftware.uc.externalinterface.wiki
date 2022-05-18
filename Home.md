@@ -74,7 +74,7 @@ None
 None
 
 ## Release Notes
-Version 1.0.0
+Version 1.0
 
  Initial publication
 
