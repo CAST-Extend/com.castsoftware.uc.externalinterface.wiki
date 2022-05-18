@@ -1,38 +1,75 @@
 Welcome to the com.castsoftware.uc.externalinterface wiki!
-We have created a multiple libraries required for Architecture Checker on AT&T requirement, it is a external interface for modernization use case.  
 
-**INTRODUCTION**
+Warning: The Extension described in this document is delivered as-is. This Extension is made available by CAST User Community and governed by Open Source License.
 
-External Interface is a combination of packages of Java and .NET of different classes which is created on requirement of AT&T, It helps to showcase a broad view of an application.
-This extension is used to find the external Interface we use the Architecture models to check the Entry and Exit from the application to external apps
+Please consider all necessary steps to validate and to test the Extension in your environment before using it in production. The extension is published under GNU LGPL v3 open source license.
 
-**In what situation should you install this extension?**
+# Table of Content
+  [Introduction](#Introduction)
 
-Use this extension to find external interface and have a more specific view of an application on Architecture Studio, it will show the dependencies and connection between object in application.
+  [In what situation should you install this extension?](#Inwhat)
 
-**AIP Console compatibility**
+  [AIP Console compatibility](#AIPConsole)
 
+  [Supported DBMS servers](#Supported)
+
+  [Configuration instructions](#Configuration)
+
+  [Analysis processing](#Analysis)
+
+  [Checks to be performed upon analysis](#Checks)
+
+  [What results can you expect?](#What)
+
+  [Known issues](#Known)
+
+  [Limitations and potential enhancements](#Limitations)
+
+  [Release Notes](#Release)
+
+
+
+## Introduction
+Architecture Checker are available which provide list of external interface of an Application with External environment/applications. These reports can be used for Modernization use case. Packages across multiple technologies are available.
+
+## In what situation should you install this extension?
+Use this extension after analysis. Use can use Console >> Architecture studio to generate the Excel reports/look at source code. If models results are finalized you can add it to Snapshot and publish to Imaging.
+
+## AIP Console compatibility
 This extension has been tested with AIP Console 1.27.x and above, and AIP 8.3.39 and above.
 
-**Analysis processing**
+## Supported DBMS servers
+This extension is compatible with CSS 3.0/4.0
 
-For analysis you need to upload the model on CAST AIP Architecture Studio.
-After you upload model you have a brief view of it.
+## Download, installation and configuration instructions
+Follow the instructions available at https://doc.castsoftware.com/display/EXTEND/Extending+CAST+AIP to download and install the extension. Unit test it at Console>>Architecture studio and if fine use it on Imaging by adding it to Snapshot.
 
-**What results can you expect?**
 
-It is expected to have a layer by layer view and see the connection between the model.
-like shown in the picture below.
-![Screenshot (32)](https://user-images.githubusercontent.com/93122168/168989573-d310905b-f7e8-40fb-bd91-750ae073e657.png)
+## Analysis processing
+Analysis needs to be completed to use these models.
+
+## Checks to be performed upon analysis
+NA
+
+## What results can you expect?
+Use the Consolidate*.CASTArchitect models and Service_Entries_Inventory_alltechno.CASTArchitect to get the results.
+Consolidate* Models 
+  Select a specific application and run the models against them. Click on green Access link to see the results. End point to other Application are listed here wrt Webservices, Mails, Network- RMI/JNDI/LDAP/SSH, Reporting, IO-Input-output , data-can be used if DB is not provided etc
+  ![Screenshot (32)](https://user-images.githubusercontent.com/93122168/168989573-d310905b-f7e8-40fb-bd91-750ae073e657.png) 
+Service_Entries_Inventory_alltechno
+ Select the link between front-end and call to Webservices - http/https End point to other Application are listed here
+ Select the link between Receive Webservices to Back-end - Entry point from other Application are listed here
+![Screenshot (32)](https://user-images.githubusercontent.com/93122168/168989573-d310905b-f7e8-40fb-bd91-750ae073e657.png) 
+Details documentation on the Models are shared inside the Extension in Description folder.
  
-**Known issues**
-
+## Known issues
 None
 
-**Limitations and potential enhancements**
-
+## Limitations and potential enhancements
 None
 
-**Release Notes**
-
+## Release Notes
 Version 1.0.0
+
+ Initial publication
+
