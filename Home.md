@@ -52,15 +52,17 @@ Analysis needs to be completed to use these models.
 NA
 
 ## What results can you expect?
-Use the Consolidate*.CASTArchitect models and Service_Entries_Inventory_alltechno.CASTArchitect to get the results.
-Consolidate* Models 
+Use the Consolidate*.CASTArchitect models and Service_Entries_Inventory_alltechno.CASTArchitect to get the results.<br />
+1. Consolidate* Models <br />
   Select a specific application and run the models against them. Click on green Access link to see the results. End point to other Application are listed here wrt Webservices, Mails, Network- RMI/JNDI/LDAP/SSH, Reporting, IO-Input-output , data-can be used if DB is not provided etc
   ![Screenshot (32)](https://user-images.githubusercontent.com/93122168/168989573-d310905b-f7e8-40fb-bd91-750ae073e657.png) 
-Service_Entries_Inventory_alltechno
+2. Service_Entries_Inventory_alltechno <br />
  Select the link between front-end and call to Webservices - http/https End point to other Application are listed here
  Select the link between Receive Webservices to Back-end - Entry point from other Application are listed here
 ![Screenshot (32)](https://user-images.githubusercontent.com/93122168/168989573-d310905b-f7e8-40fb-bd91-750ae073e657.png) 
-Details documentation on the Models are shared inside the Extension in Description folder.
+3. Detailed Documentation<br />
+Present inside Description folder
+![Screenshot (32)](https://user-images.githubusercontent.com/93122168/168989573-d310905b-f7e8-40fb-bd91-750ae073e657.png) 
  
 ## Known issues
 None
