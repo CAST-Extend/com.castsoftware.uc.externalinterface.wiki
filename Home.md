@@ -55,14 +55,17 @@ NA
 Use the Consolidate*.CASTArchitect models and Service_Entries_Inventory_alltechno.CASTArchitect to get the results.<br />
 1. Consolidate* Models <br />
   Select a specific application and run the models against them. Click on green Access link to see the results. End point to other Application are listed here wrt Webservices, Mails, Network- RMI/JNDI/LDAP/SSH, Reporting, IO-Input-output , data-can be used if DB is not provided etc
-  ![Screenshot (32)](https://user-images.githubusercontent.com/93122168/168989573-d310905b-f7e8-40fb-bd91-750ae073e657.png) 
+ <img width="956" alt="Screenshot (32)" src="https://user-images.githubusercontent.com/93122168/169007295-212601aa-9452-41c3-8db8-b4d51e97faad.png">
+
 2. Service_Entries_Inventory_alltechno <br />
  Select the link between front-end and call to Webservices - http/https End point to other Application are listed here
  Select the link between Receive Webservices to Back-end - Entry point from other Application are listed here
-![Screenshot (32)](https://user-images.githubusercontent.com/93122168/168989573-d310905b-f7e8-40fb-bd91-750ae073e657.png) 
-3. Detailed Documentation<br />
+<img width="592" alt="Screenshot (37)" src="https://user-images.githubusercontent.com/93122168/169007405-c36839f7-1e06-4b03-adeb-14d27f9f9cda.png">
+ 
+3. Detail Documentation<br />
 Present inside Description folder
-![Screenshot (32)](https://user-images.githubusercontent.com/93122168/168989573-d310905b-f7e8-40fb-bd91-750ae073e657.png) 
+<img width="739" alt="Screenshot (39)" src="https://user-images.githubusercontent.com/93122168/169007467-f87bdaf1-7ae8-4297-aec3-09778b0f59c8.png">
+ 
  
 ## Known issues
 None
