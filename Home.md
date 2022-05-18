@@ -55,7 +55,7 @@ NA
 Use the Consolidate*.CASTArchitect models and Service_Entries_Inventory_alltechno.CASTArchitect to get the results.<br />
 1. Consolidate* Models <br />
   Select a specific application and run the models against them. Click on green Access link to see the results. End point to other Application are listed here wrt Webservices, Mails, Network- RMI/JNDI/LDAP/SSH, Reporting, IO-Input-output , data-can be used if DB is not provided etc
- <img width="956" alt="Screenshot (32)" src="https://user-images.githubusercontent.com/93122168/169007295-212601aa-9452-41c3-8db8-b4d51e97faad.png">
+<img width="956" alt="Screenshot (32)" src="https://user-images.githubusercontent.com/93122168/169015240-0c8cdf46-af5c-4d6d-9d4c-93386ce90fa1.png">
 
 2. Service_Entries_Inventory_alltechno <br />
  Select the link between front-end and call to Webservices - http/https End point to other Application are listed here
