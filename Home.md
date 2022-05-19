@@ -5,17 +5,17 @@ Warning: The Extension described in this document is delivered as-is. This Exten
 Please consider all necessary steps to validate and to test the Extension in your environment before using it in production. The extension is published under GNU LGPL v3 open source license.
 
 # Table of Content
-  [Introduction](#Introduction)
-  [In what situation should you install this extension?](#situation)
-  [AIP Console compatibility](#AIPcompatibility)
-  [Supported DBMS servers](#SupportedDBMS)
-  [Configuration instructions](#Configuration)
-  [Analysis processing](#Analysis)
-  [Checks to be performed upon analysis](#Checks)
-  [What results can you expect?](#What)
-  [Known issues](#KnownIssues)
-  [Limitations and potential enhancements](#Limitations)
-  [Release Notes](#Release)
+  [Introduction](#Introduction)  
+  [In what situation should you install this extension?](#situation)  
+  [AIP Console compatibility](#AIPcompatibility)  
+  [Supported DBMS servers](#SupportedDBMS)  
+  [Configuration instructions](#Configuration)  
+  [Analysis processing](#Analysis)  
+  [Checks to be performed upon analysis](#Checks)  
+  [What results can you expect?](#What)  
+  [Known issues](#KnownIssues)  
+  [Limitations and potential enhancements](#Limitations)  
+  [Release Notes](#Release)  
 
 
 <a name="Introduction"></a>
