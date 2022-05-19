@@ -82,7 +82,7 @@ Present inside Description folder
 
 - Increase the supported frameworks and libraries taken into account in the various models.   
 
-<a name="RNs"></a>
+<a name="Release"></a>
 ## Release Notes
 
 ## Version 1.0.0
