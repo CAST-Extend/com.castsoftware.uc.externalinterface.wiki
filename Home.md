@@ -6,29 +6,19 @@ Please consider all necessary steps to validate and to test the Extension in you
 
 # Table of Content
   [Introduction](#Introduction)
-
-  [In what situation should you install this extension?](#Inwhat)
-
-  [AIP Console compatibility](#AIPConsole)
-
-  [Supported DBMS servers](#Supported)
-
+  [In what situation should you install this extension?](#situation)
+  [AIP Console compatibility](#AIPcompatibility)
+  [Supported DBMS servers](#SupportedDBMS)
   [Configuration instructions](#Configuration)
-
   [Analysis processing](#Analysis)
-
   [Checks to be performed upon analysis](#Checks)
-
   [What results can you expect?](#What)
-
   [Known issues](#KnownIssues)
-
   [Limitations and potential enhancements](#Limitations)
-
   [Release Notes](#Release)
 
 
-<a name="introduction"></a>
+<a name="Introduction"></a>
 ## Introduction
 Architecture Checker are available which provide list of external interface of an Application with External environment/applications. These reports can be used for Modernization use case. Packages across multiple technologies are available.
 
