@@ -33,10 +33,12 @@ Please consider all necessary steps to validate and to test the Extension in you
 Architecture Checker are available which provide list of external interface of an Application with External environment/applications. These reports can be used for Modernization use case. Packages across multiple technologies are available.
 
 ## In what situation should you install this extension?
+When you want to discover how your application interacts with other applications and with the operating system.  
+This series of Architecture Checker models highlights the calls to "external APIs".  
 Use this extension after analysis. Use can use Console >> Architecture studio to generate the Excel reports/look at source code. If models results are finalized you can add it to Snapshot and publish to Imaging.
 
 ## AIP Console compatibility
-This extension has been tested with AIP Console 1.27.x and above, and AIP 8.3.39 and above.
+This extension has been tested with AIP Console 1.27.0 and AIP 8.3.39. It is compatible with any above releases.
 
 ## Supported DBMS servers
 This extension is compatible with CSS 3.0/4.0
@@ -49,7 +51,7 @@ Follow the instructions available at https://doc.castsoftware.com/display/EXTEND
 Analysis needs to be completed to use these models.
 
 ## Checks to be performed upon analysis
-NA
+N/A
 
 ## What results can you expect?
 Use the Consolidate*.CASTArchitect models and Service_Entries_Inventory_alltechno.CASTArchitect to get the results.<br />
@@ -58,23 +60,27 @@ Use the Consolidate*.CASTArchitect models and Service_Entries_Inventory_alltechn
 <img width="956" alt="Screenshot (32)" src="https://user-images.githubusercontent.com/93122168/169015240-0c8cdf46-af5c-4d6d-9d4c-93386ce90fa1.png">
 
 2. Service_Entries_Inventory_alltechno <br />
- Select the link between front-end and call to Webservices - http/https End point to other Application are listed here
- Select the link between Receive Webservices to Back-end - Entry point from other Application are listed here
+ Select the link between front-end and call to Webservices - http/https End point to other Application are listed here    
+ Select the link between Receive Webservices to Back-end - Entry point from other Application are listed here    
 <img width="592" alt="Screenshot (37)" src="https://user-images.githubusercontent.com/93122168/169017487-d60f175e-fef8-40df-ae00-3b6408236696.png">
  
-3. Detail Documentation<br />
-Present inside Description folder
+3. Detail Documentation<br />   
+Present inside Description folder    
 <img width="739" alt="Screenshot (39)" src="https://user-images.githubusercontent.com/93122168/169007467-f87bdaf1-7ae8-4297-aec3-09778b0f59c8.png">
  
  
 ## Known issues
-None
+
+- None
+
 
 ## Limitations and potential enhancements
-None
+
+- Increase the supported frameworks and libraries taken into account in the various models.   
+
 
 ## Release Notes
-Version 1.0.0
 
- Initial publication
+## Version 1.0.0
+* Initial publication
 
