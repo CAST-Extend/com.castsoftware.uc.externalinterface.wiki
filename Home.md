@@ -21,7 +21,7 @@ Please consider all necessary steps to validate and to test the Extension in you
 
   [What results can you expect?](#What)
 
-  [Known issues](#Known)
+  [Known issues](#KnownIssues)
 
   [Limitations and potential enhancements](#Limitations)
 
@@ -50,13 +50,15 @@ This extension is compatible with CSS 3.0/4.0
 ## Download, installation and configuration instructions
 Follow the instructions available at https://doc.castsoftware.com/display/EXTEND/Extending+CAST+AIP to download and install the extension. Unit test it at Console>>Architecture studio and if fine use it on Imaging by adding it to Snapshot.
 
-<a name="Operation"></a>
+<a name="Analysis"></a>
 ## Analysis processing
 Analysis needs to be completed to use these models.
 
+<a name="Checks"></a>
 ## Checks to be performed upon analysis
 N/A
 
+<a name="What"></a>
 ## What results can you expect?
 Use the Consolidate*.CASTArchitect models and Service_Entries_Inventory_alltechno.CASTArchitect to get the results.<br />
 1. Consolidate* Models <br />
