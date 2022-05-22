@@ -9,6 +9,7 @@ Please consider all necessary steps to validate and to test the Extension in you
   [In what situation should you install this extension?](#situation)  
   [AIP Console compatibility](#AIPcompatibility)  
   [Supported DBMS servers](#SupportedDBMS)  
+  [Supported Technologies](#SupportedTechnologies)  
   [Configuration instructions](#Configuration)  
   [Analysis processing](#Analysis)  
   [Checks to be performed upon analysis](#Checks)  
@@ -35,6 +36,17 @@ This extension has been tested with AIP Console 1.27.0 and AIP 8.3.39. It is com
 <a name="SupportedDBMS"></a>
 ## Supported DBMS servers
 This extension is compatible with CSS 3.0/4.0
+
+<a name="SupportedTechnologies"></a>
+## Supported Technologies
+This extension brings Archiecture Models for the following technologies:   
+
+
+| Category  | Java  | .Net  | Python  | HTML5  | Python |
+|---|---|---|---|---|---|
+| Web Services  | X  | X  |  X | X | X |
+| Data |   |   |   |   |
+| IO  |   |   |   |   |
 
 <a name="Configuration"></a>
 ## Download, installation and configuration instructions
