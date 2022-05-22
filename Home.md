@@ -42,17 +42,18 @@ This extension is compatible with CSS 3.0/4.0
 This extension brings Archiecture Models for the following technologies:   
 
 
-| Category      | Java  | .Net  | Python  | HTML5  | AngularJS|
+|Category      | Java  | .Net  | Python  | HTML5  | AngularJS|
 |---------------|-------|-------|---------|--------|----------|
-| Web Services  | X     | X     |  X      | X      | X        |
-| Data          |       |       |         |        |          |
-| IO            |       |       |         |        |          |
-| email         |       |       |         |        |          |
-| Messaging     |       |       |         |        |          |
-| Network       |       |       |         |        |          |
-| Reporting     |       |       |         |        |          |
-| Telnet        |       |       |         |        |          |
-| others        |       |       |         |        |          |
+| Web Services  |   X   |   X   |  X      | X      | X        |
+| Data          |   X   |   X   |         |        |          |
+| IO            |   X   |   X   |         |        |          |
+| email         |   X   |   X   |         |        |          |
+| Messaging     |   X   |   X   |         |        |          |
+| Middleware    |   X   |       |         |        |          |
+| Network       |   X   |   X   |         |        |          |
+| Reporting     |   X   |   X   |         |        |          |
+| Telnet        |   X   | TOBE  |         |        |          |
+| others        |   X   |       |         |        |          |
 
 <a name="Configuration"></a>
 ## Download, installation and configuration instructions
