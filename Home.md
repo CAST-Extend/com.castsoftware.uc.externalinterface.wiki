@@ -39,7 +39,7 @@ This extension is compatible with CSS 3.0/4.0
 
 <a name="SupportedTechnologies"></a>
 ## Supported Technologies
-This extension brings Architecture Studio Models for the following technologies:   
+This extension brings Architecture Studio Models for the following technologies and library categories:   
 
 
 |Category       | Java  | .Net  | Python  | HTML5  | AngularJS|
