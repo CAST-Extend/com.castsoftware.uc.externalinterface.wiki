@@ -21,13 +21,12 @@ Please consider all necessary steps to validate and to test the Extension in you
 
 <a name="Introduction"></a>
 ## Introduction
-Architecture Checker are available which provide list of external interface of an Application with External environment/applications. These reports can be used for Modernization use case. Packages across multiple technologies are available.
+Architecture Checker Models can be used to get the list of external interface of an Application with External environment/applications. These reports can be used for Modernization use case. Packages across multiple technologies are available.
 
 <a name="situation"></a>
 ## In what situation should you install this extension?
 When you want to discover how your application interacts with other applications.  
-This series of Architecture Checker models highlights the calls to "external APIs".  
-Use this extension after analysis. Use can use Console >> Architecture studio to generate the Excel reports/look at source code. If models results are finalized you can add it to Snapshot and publish to Imaging.
+Use this extension after analysis. You can use Console >> Architecture studio to generate the Excel reports/look at source code. If models results are finalized you can add it to Snapshot and publish to Imaging.
 
 <a name="AIPcompatibility"></a>
 ## AIP Console compatibility
