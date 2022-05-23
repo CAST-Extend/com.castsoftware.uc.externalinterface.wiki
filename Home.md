@@ -25,7 +25,7 @@ Architecture Checker are available which provide list of external interface of a
 
 <a name="situation"></a>
 ## In what situation should you install this extension?
-When you want to discover how your application interacts with other applications and with the operating system.  
+When you want to discover how your application interacts with other applications.  
 This series of Architecture Checker models highlights the calls to "external APIs".  
 Use this extension after analysis. Use can use Console >> Architecture studio to generate the Excel reports/look at source code. If models results are finalized you can add it to Snapshot and publish to Imaging.
 
