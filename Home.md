@@ -45,8 +45,8 @@ This extension brings Architecture Studio Models for the following technologies 
 |Category       | Java  | .Net  | Python  | HTML5  | AngularJS|
 |---------------|-------|-------|---------|--------|----------|
 | Web Services  |   X   |   X   |  X      | X      | X        |
-| Data          |   X   |   X   |         |        |          |
-| IO            |   X   |   X   |         |        |          |
+| Data          |   X   |   X   |  X       |        |          |
+| IO            |   X   |   X   |  X       |        |          |
 | email         |   X   |   X   |         |        |          |
 | Messaging     |   X   |   X   |         |        |          |
 | Middleware    |   X   |       |         |        |          |
