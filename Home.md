@@ -98,3 +98,6 @@ Present inside Description folder
 ## Version 1.0.0
 * Initial publication
 
+## Version 1.0.1
+* Fixed the issue with Nuget Install where most of the folders are not installed  
+
