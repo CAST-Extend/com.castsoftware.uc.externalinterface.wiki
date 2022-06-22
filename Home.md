@@ -101,3 +101,5 @@ Present inside Description folder
 ## Version 1.0.1
 * Fixed the issue with Nuget Install where most of the folders are not installed  
 
+## Version 1.0.2  
+* Added some links in not like section of Java (webservices, IO, Network, Messaging) and .NET(Messaging and IO)   
